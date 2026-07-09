@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>El Universo Raro</title>
+    <description><![CDATA[Historias reales que parecen imposibles. Tragedias olvidadas, misterios, sucesos que cambiaron leyes y vidas... Cada semana, una historia real contada como un documental. Porque el universo es mucho más raro de lo que crees.]]></description>
+    <link>https://github.com/jcyebenes-hub/Podcast-ElUniversoRaro</link>
+    <language>es-ES</language>
+    <lastBuildDate>Thu, 09 Jul 2026 20:27:09 +0000</lastBuildDate>
+    <atom:link href="https://jcyebenes-hub.github.io/Podcast-ElUniversoRaro/feed.xml" rel="self" type="application/rss+xml"/>
+    <itunes:author>El Universo Raro</itunes:author>
+    <itunes:owner>
+      <itunes:name>El Universo Raro</itunes:name>
+      <itunes:email>juan_carlos_y@hotmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://jcyebenes-hub.github.io/Podcast-ElUniversoRaro/portada_programa.jpg"/>
+    <itunes:category text="History"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>E1 · El vuelo que nunca llegó (España, 1988)</title>
+      <description><![CDATA[30 de junio de 1988. Un helicóptero de la DGT despega de Madrid con cinco personas a bordo, entre ellas la directora general de Tráfico, Rosa de Lima Manzano. Nunca llegó a su destino. Esta es la historia real de la tragedia del Guadarrama: la búsqueda desesperada entre la niebla, el hallazgo en Cabeza de Hierro y cómo aquel accidente cambió para siempre las normas de vuelo en España.]]></description>
+      <enclosure url="https://jcyebenes-hub.github.io/Podcast-ElUniversoRaro/episodios/ep001.mp3" length="11656088" type="audio/mpeg"/>
+      <guid isPermaLink="false">eur-ep001</guid>
+      <pubDate>Thu, 09 Jul 2026 14:44:10 +0000</pubDate>
+      <itunes:duration>00:08:05</itunes:duration>
+      <itunes:image href="https://jcyebenes-hub.github.io/Podcast-ElUniversoRaro/portadas/ep001.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>1</itunes:episode>
+    </item>
+  </channel>
+</rss>

@@ -7,7 +7,7 @@
     <description><![CDATA[Historias reales que parecen imposibles. Tragedias olvidadas, misterios, sucesos que cambiaron leyes y vidas... Cada semana, una historia real contada como un documental. Porque el universo es mucho más raro de lo que crees.]]></description>
     <link>https://github.com/jcyebenes-hub/Podcast-ElUniversoRaro</link>
     <language>es-ES</language>
-    <lastBuildDate>Thu, 09 Jul 2026 20:27:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 10 Jul 2026 06:54:11 +0000</lastBuildDate>
     <atom:link href="https://jcyebenes-hub.github.io/Podcast-ElUniversoRaro/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>El Universo Raro</itunes:author>
     <itunes:owner>
@@ -18,6 +18,17 @@
     <itunes:category text="History"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>E2 · La explosión silenciada: Peñaranda de Bracamonte (España, 1939)</title>
+      <description><![CDATA[9 de julio de 1939. Apenas tres meses después del final de la Guerra Civil, un tren militar cargado de amonal y munición entra en la estación de Peñaranda de Bracamonte (Salamanca) con una rueda al rojo vivo. La explosión del convoy alcanza un polvorín con más de 300 toneladas de bombas y borra del mapa la estación y barrios enteros: más de un centenar de muertos, 1.500 heridos y 1.000 viviendas destruidas en un pueblo de 4.500 habitantes. El régimen censuró la tragedia y falseó las cifras. Esta es la historia real de la explosión silenciada, que tardó 75 años en tener un memorial.]]></description>
+      <enclosure url="https://jcyebenes-hub.github.io/Podcast-ElUniversoRaro/episodios/ep002.mp3" length="12270488" type="audio/mpeg"/>
+      <guid isPermaLink="false">eur-ep002</guid>
+      <pubDate>Fri, 10 Jul 2026 06:54:11 +0000</pubDate>
+      <itunes:duration>00:08:31</itunes:duration>
+      <itunes:image href="https://jcyebenes-hub.github.io/Podcast-ElUniversoRaro/portadas/ep002.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>2</itunes:episode>
+    </item>
     <item>
       <title>E1 · El vuelo que nunca llegó (España, 1988)</title>
       <description><![CDATA[30 de junio de 1988. Un helicóptero de la DGT despega de Madrid con cinco personas a bordo, entre ellas la directora general de Tráfico, Rosa de Lima Manzano. Nunca llegó a su destino. Esta es la historia real de la tragedia del Guadarrama: la búsqueda desesperada entre la niebla, el hallazgo en Cabeza de Hierro y cómo aquel accidente cambió para siempre las normas de vuelo en España.]]></description>
